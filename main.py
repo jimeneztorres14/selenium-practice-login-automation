@@ -68,7 +68,7 @@ def click_logout(driver):
     """Click the 'Log out' button on the success page."""
     # Wait for the "Log out" link/button to be clickable, then click
     logout_button = wait.until(
-        EC.element_to_be_clickable((By.CLASS_NAME, "wp-block-button__link"))
+        EC.element_to_be_clickable((By.ID, "logout"))
     )
     logout_button.click()
 
